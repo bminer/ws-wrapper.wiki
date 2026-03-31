@@ -3,7 +3,7 @@ Auto-reconnect is not a feature of `ws-wrapper`.
 It can be implemented manually or using another lib.  Here's an example of random exponential back-off...
 
 ```javascript
-const WebSocketWrapper = require("ws-wrapper");
+import WebSocketWrapper from "ws-wrapper";
 
 // Exponential back-off configuration for auto-reconnect
 const RECONNECT_VALUE_MIN = 1000 // 1 second
